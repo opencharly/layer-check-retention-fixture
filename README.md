@@ -44,7 +44,7 @@ exists and records a generation stamp.
 
 - `charly.yml` — the `check-retention-fixture:` candy entity: the `write:` marker
   step and its `check:` assertions.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
